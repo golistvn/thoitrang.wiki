@@ -7,4 +7,4 @@ Dưới đây là **8 địa chỉ bán giày cũ ở Hồ Chí Minh** cực kì
 
 [8 Tiệm giày cũ Sài Gòn tốt nhất](https://golist.vn/go-list/tiem-giay-cu-2hand-o-sai-gon-chat-luong-nhat.html)
 
-Xem thêm thông tin tại các trang mạng xã hội của chúng tôi:[twitter](https://twitter.com/golistvn/status/1395318629655220226); [facebook golist](https://www.facebook.com/GoListvnn/posts/132473835535930?__tn__=-R)
+Xem thêm thông tin tại các trang mạng xã hội của chúng tôi: [twitter](https://twitter.com/golistvn/status/1395318629655220226); [facebook golist](https://www.facebook.com/GoListvnn/posts/132473835535930?__tn__=-R)
